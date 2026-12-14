@@ -1,13 +1,26 @@
-nomePessoa = input("Digite seu Nome: ")
+############# minha resolucão
+
+nomePessoa = str(input('Digite seu Nome: ')).strip()
+
 nomeMaiusculo = nomePessoa.upper()
-print(nomeMaiusculo)
+print('Seu nome e MAIÚSCULO: {}'.format(nomeMaiusculo))
 
 nomeMinusculo = nomePessoa.lower()
-print(nomeMinusculo)
+print('Seu nome em minúsculas: {},'.format(nomeMinusculo))
 
 fraseFormatada = len(nomePessoa.replace(' ',''))
-print(fraseFormatada)
+print('Seu nome tem ao todo {} letras'.format(fraseFormatada))
 
-SeparaFrase = nomePessoa.split()
-primeiroNome = SeparaFrase[0]
-print(len(primeiroNome))
+separaFrase = nomePessoa.split()
+primeiroNome = separaFrase[0]
+print('seu primeiro nome tem {} letras'.format(len(primeiroNome)))
+
+
+
+
+# ######################### sem salvar em variváveis
+nomePessoa = str(input('Digite seu nome: ')).strip()
+print('Seu nome e MAIÚSCULAS: {},'.format(nomePessoa.upper()))
+print('Seu nome e minúsculas: {},'.format(nomePessoa.lower()))
+print('Seu nome tem ao todo {} letras'.format(len(nomePessoa)-nomePessoa.count(' ')))
+print('Seu primeiro nome tem {} letras'.format(nomePessoa.find(' ')))
