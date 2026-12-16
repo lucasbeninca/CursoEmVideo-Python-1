@@ -1,16 +1,9 @@
 
+############################# SOLUCAO STRING
 num = input("Digite um numero de 0 a 9999: ")
+print(' \n  Unidade: {}, \n  Dezena: {}, \n Centena: {}, \n Milhar: {}'.format(num[3],num[2],num[1],num[0]))
 
-fatiada = frase = num[0:4]
-unidade = fatiada[3]
-dezena = fatiada[2]
-centena = fatiada[1]
-milhar = fatiada[0]
-
-print(' \n  Unidade: {}, \n  Dezena: {}, \n Centena: {}, \n Milhar: {}'.format(unidade,dezena,centena,milhar))
-
-
-#solucão matemática
+############################# SOLUCAO MATEMATICA 
 # numeroEscolhido = int(input("Digite o numero de 0 a 9999: "))
 # unidade = numeroEscolhido % 10
 # dezena = numeroEscolhido // 10 % 10

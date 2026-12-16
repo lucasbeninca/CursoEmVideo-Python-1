@@ -1,7 +1,7 @@
 frase = 'Curso em Vídeo Python'
 
-#FATIAMENTO
-fraseFormatada = frase[9:13]
+#FATIAMENTO COMECA NO 9 E VAI ATÉ O 12
+fraseFormatada = frase[9:12]
 print(fraseFormatada)
 
 # Do 9 ao 21 pulando de 2 em 2
